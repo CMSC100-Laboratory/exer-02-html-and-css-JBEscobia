@@ -1,16 +1,21 @@
-.flex-container {
+.flex-previous-project {
     display: flex;
+    justify-content: space-evenly
     border-style: solid;
     border-width: 5px;
-    border-color: red;
+    border-color: rgb(230, 255, 255);
     flex-direction: row;
+    border-radius: 10px;
+    gap: 10px;
 }
 
 .featured-photo {
     display: flex;
+    justify-content:center;
     border-style: solid;
     border-width: 5px;
-    border-color: red;
+    border-color: rgb(230, 255, 255);
+    border-radius: 25px;
     flex-direction: row;
 }
 
@@ -18,28 +23,57 @@
     display: flex;
     border-style: solid;
     border-width: 5px;
-    border-color: rgb(255, 0, 200);
+    border-color: rgb(230, 255, 255);
     flex-direction: row;
+    border-radius: 25px;
 }
 
-.flex-container2 {
+.flex-skills-autobiography {
     display: flex;
+    justify-content: space-evenly;
     border-style: solid;
     border-width: 5px;
-    border-color: rgb(0, 255, 51);
+    border-radius: 10px;
+    border-color: rgb(230, 255, 255);
     flex-direction: row;
+    gap: 15px;
 }
+
 .flex-item {
     border-style: solid;
+    justify-content: center;
     border-width: 2px;
-    border-color: red;
+    border-color: rgb(230, 255, 255);
+    background-color: white;
+    border-radius: 25px;
 }
 
-.flex-container3 {
+.flex-nav-item {
     display: flex;
+    justify-content: center;
+    border-style: solid;
+    border-width: 2px;
+    border-color: rgb(230, 255, 255);
+    background-color: white;
+    border-radius: 50px;
+}
+
+.flex-logo {
+    display: flex;
+    justify-content:center;
+    border-style: solid;
+    border-width: 2px;
+    border-color: black;
+    border-radius: 25px;
+}
+
+.flex-footercontent{
+    display: flex;
+    justify-content: space-evenly
     border-style: solid;
     border-width: 5px;
-    border-color: rgb(0, 255, 51);
+    border-color: rgb(230, 255, 255);
     flex-direction: row;
+    border-radius: 10px;
 }
 
